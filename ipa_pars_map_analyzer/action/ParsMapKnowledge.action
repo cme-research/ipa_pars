@@ -1,0 +1,18 @@
+# Map Knowledge action
+# Provides interface to get the knowledge from map
+
+# goal definition
+sensor_msgs/Image input_map
+float32 map_resolution
+geometry_msgs/Pose map_origin
+std_msgs/Float32 robot_radius
+#ipa_pars_map_analyzer/SquareInformation[] square_information
+
+---
+
+#result definition
+
+ipa_pars_map_analyzer/SquareInformation[] square_information
+
+---
+#feedback definition
