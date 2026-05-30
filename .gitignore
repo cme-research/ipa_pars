@@ -6,18 +6,15 @@
 *.settings
 *.swp
 *.o
-output
-output.sas
-sas_plan
 pddl_examples
 action_interfaces
-build/
 
 # build artifacts / planner output
+build/
+installed/
 .ros/
 tmp/
-installed/
-build/
-*.sas
 output
+output.sas
+*.sas
 sas_plan
